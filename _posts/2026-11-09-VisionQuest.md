@@ -5,7 +5,7 @@ title: VisionQuest
 subtitle: How is part 3 of the WandaVision series?
 description: VisionQuest Movie Review
 category: TVShow
-image: /assets/img/uploads/VisionQuest.jpg
+image: /assets/img/uploads/VisonQuest.jpg
 optimized_image: /assets/img/uploads/VisionQuest-Wide.jpeg
 author: prestonmoline
 ---
