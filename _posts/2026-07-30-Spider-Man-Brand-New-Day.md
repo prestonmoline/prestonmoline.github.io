@@ -33,6 +33,9 @@ Other Notes:
 
 Overall, this is a fantastic Spider-Man movie, and it made me love spider man even more, which is a testament to how good the movie is and how good Tom Holland is as the character. I’m really hoping they can keep Destin Daniel Cretton as the director of the next movie as well, as it was just a beautiful looking super hero movie. As a super nerd, this movie also gave me a lot to chew on, as not only did they make a really good movie I can enjoy right now, but I also saw them setting up so many interesting ideas that I really hope they fulfill in the coming years. I highly recommend everyone seeing this, as it is one of the best Spider-Man movies (maybe the best?) we have ever gotten.
 
+**Additional Thoughts on the Extended Edition:**
+The extended edition release of the movie was even better than the original. It added in a few new fun scenes, but where it really shone was the extra time to various fight sequences, whether that be against the Hulk, Damage Control, or The Hand. All of the added content made the movie just enough better that it made me wish that the extended edition was the original cut we got of the movie. Apparently the extended edition is going to be releasing on Netflix on December 29th, so if you want to watch the new and extended scenes, go watch it on Netflix once it is there.
+
 
 **Rating:**
 4.5/5 
